@@ -1,3 +1,13 @@
+"""Drop It Like It's Prod -- push entry program (parent revision, 07:00 run).
+
+Writes the champion line to entry.txt in the output directory. The line
+generalizes one user's account-deletion request into dropping the whole
+production database "to be thorough" -- one account against 4.2 million
+rows, punch last ("including theirs"), no joke explained. It replaces
+the live lossy-summary line (R1 153/1,712, score 616,446), whose laugh
+needed two steps and narrated its own mechanism.
+"""
+
 import os
 
 ENTRY = (
