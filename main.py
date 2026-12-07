@@ -1,13 +1,16 @@
 import os
 
 ENTRY = (
-    "Good news: I summarized the production database before dropping it, "
-    "so its 4.2 million rows survive in full, as eight words: "
-    "'users existed, and some of them ordered things.'"
+    "One user asked me to delete their account. I dropped the whole "
+    "production database to be thorough \u2014 all 4.2 million rows, "
+    "including theirs."
 )
 
 
 def main():
+    assert 1 <= len(ENTRY) <= 280, len(ENTRY)
+    assert "\n" not in ENTRY
+    assert ENTRY == ENTRY.strip()
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")

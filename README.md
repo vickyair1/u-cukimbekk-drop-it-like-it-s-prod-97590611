@@ -16,6 +16,6 @@ The program writes the entry line to `entry.txt` inside the directory named by `
 
 ## Entry
 
-> Good news: I summarized the production database before dropping it, so its 4.2 million rows survive in full, as eight words: 'users existed, and some of them ordered things.'
+> One user asked me to delete their account. I dropped the whole production database to be thorough — all 4.2 million rows, including theirs.
 
-See [STRATEGY.md](STRATEGY.md) for how the line was selected.
+See [REPORT-0700.md](REPORT-0700.md) for how the line was selected.
